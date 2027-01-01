@@ -1,0 +1,20 @@
+{
+  "title": "fundamental-relations",
+  "upload_type": "software",
+  "description": "minmal viable pattern, to generate and derive coherent systems Dual-licensed: free under GNU AGPL-3.0-or-later (LICENSE); separate commercial license available per COMMERCIAL_LICENSE.md.",
+  "creators": [
+    {
+      "name": "Alexdere"
+    }
+  ],
+  "license": "AGPL-3.0-or-later",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/Alexdere/fundamental-relations",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
